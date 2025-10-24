@@ -1,0 +1,66 @@
+body{
+  margin: 0;
+  font-family: 'Fredoka', sans-serif
+}
+
+.secao-cabecalho{
+  margin: 0 auto;
+  border-bottom: 1px solid #d5d5d5;
+}
+
+.secao-cabecalho p{
+  font-weight: bold;
+  font-size: 22px;
+  padding: 20px;
+}
+
+.geral{
+  width: 800px;
+  margin: 0 auto;
+}
+
+.secao-topo{
+  background-image: url(../img/capa.jpg);
+  min-height: 500px;
+  background-size: cover;
+}
+
+.secao-topo-texto{
+  text-align: right;
+  padding: 50px 20px;
+}
+
+
+.img{
+  height: 180px;
+  width: 250px;
+}
+
+.secao-atuacao{
+  background: url(../img/fundo.jpg) fixed;
+  padding: 50px;
+  background-size: cover;
+}
+
+.secao-atuacao h3{
+  font-size: 36px;
+  text-align: center;
+  width: 200px;
+  margin: 0 auto;
+  background-color: #fff;
+  border-radius: 20px;
+}
+
+.interno{
+  padding: 50px 20px;
+}
+
+.geral span{
+  border-left: 1px solid;
+  font-size: 20px;
+  padding-left: 10px;
+}
+
+h1, h2, h3{
+  margin: 0;
+}
